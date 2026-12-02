@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pembuat | Ekspedisi Alam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER PROFILE -->
+    <header class="profile-hero">
+        <h1>PROFIL PEMBUAT</h1>
+        <p>Mengenal lebih dekat pembuat website Ekspedisi Alam.</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-container">
+
+            <h2>EXPLORE<span>.</span></h2>
+
+            <div class="nav-links">
+                <a href="index.html">Beranda</a>
+                <a href="index.html#destinasi">Destinasi</a>
+                <a href="Profil.html">Profil</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- BIODATA -->
+        <section class="profile-section">
+
+            <h2>Biodata Pembuat Website</h2>
+
+            <div class="biodata-container">
+
+                <img src="images/profil.jpg"
+                     alt="Foto Fatih El Rayyan"
+                     class="profile-image float-left">
+
+                <div class="table-wrapper">
+
+                    <table>
+                        <tbody>
+                            <tr>
+                                <th>Nama</th>
+                                <td>Fatih El Rayyan</td>
+                            </tr>
+
+                            <tr>
+                                <th>NIM</th>
+                                <td>2510120005</td>
+                            </tr>
+
+                            <tr>
+                                <th>TTL</th>
+                                <td>Gunung Kidul, 26 April 2006</td>
+                            </tr>
+
+                            <tr>
+                                <th>Alamat</th>
+                                <td>Perum Grand Putra Mandiri Blok I-6</td>
+                            </tr>
+
+                            <tr>
+                                <th>Program Studi</th>
+                                <td>Sistem Informasi</td>
+                            </tr>
+
+                            <tr>
+                                <th>Universitas</th>
+                                <td>Universitas Ary Ginanjar</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </div>
+
+                <div class="clear"></div>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="profile-section">
+
+            <h2>Riwayat Pendidikan</h2>
+
+            <ol class="education">
+                <li>MIN Al-Azhar Asy-Syarif</li>
+                <li>Pondok Modern Darussalam Gontor</li>
+                <li>Universitas Ary Ginanjar</li>
+            </ol>
+
+        </section>
+
+        <!-- GUEST BOOK -->
+        <section id="buku-tamu" class="profile-section">
+
+            <h2>Buku Tamu</h2>
+
+            <p>Berikan penilaian dan pesan untuk website ini.</p>
+
+            <form action="#" method="post">
+
+                <label for="nama">Nama Lengkap</label>
+
+                <input type="text"
+                       id="nama"
+                       name="nama"
+                       placeholder="Masukkan nama Anda"
+                       required>
+
+                <label for="email">Alamat Email</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Masukkan email Anda"
+                       required>
+
+                <label>Jenis Kelamin</label>
+
+                <div class="form-option">
+
+                    <input type="radio"
+                           id="lk"
+                           name="jk"
+                           value="Laki-laki"
+                           required>
+
+                    <label for="lk">Laki-laki</label>
+
+                    <input type="radio"
+                           id="pr"
+                           name="jk"
+                           value="Perempuan">
+
+                    <label for="pr">Perempuan</label>
+
+                </div>
+
+                <label for="penilaian">Penilaian Website</label>
+
+                <select id="penilaian"
+                        name="penilaian"
+                        required>
+
+                    <option value="">-- Pilih Penilaian --</option>
+                    <option value="Sangat Baik">Sangat Baik</option>
+                    <option value="Baik">Baik</option>
+                    <option value="Cukup">Cukup</option>
+                    <option value="Kurang">Kurang</option>
+
+                </select>
+
+                <label for="pesan">Pesan dan Saran</label>
+
+                <textarea id="pesan"
+                          name="pesan"
+                          rows="5"
+                          placeholder="Tuliskan pesan Anda..."
+                          required></textarea>
+
+                <div class="form-buttons">
+
+                    <button type="submit">Kirim Pesan</button>
+
+                    <button type="reset" class="reset-btn">
+                        Reset
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>EXPLORE<span>.</span></h2>
+
+        <p>Explore the Beauty of Indonesia</p>
+
+        <p>
+            &copy; 2026 Ekspedisi Alam |
+            Assessment III Bahasa Markup
+        </p>
+
+        <a href="index.html">Kembali ke Beranda</a>
+
+    </footer>
+
+</body>
+</html>

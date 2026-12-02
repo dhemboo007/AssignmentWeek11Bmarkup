@@ -1,0 +1,639 @@
+
+/* =================================
+   1. GENERAL STYLE
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background-color: #f4f6fa;
+    color: #252b38;
+    line-height: 1.7;
+}
+
+/* =================================
+   2. HERO SECTION
+================================= */
+
+.hero {
+    min-height: 480px;
+
+    background:
+        linear-gradient(
+            rgba(5, 15, 35, 0.75),
+            rgba(5, 15, 35, 0.8)
+        ),
+        url("images/bromo.jpg") center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 40px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.subtitle,
+.section-label {
+    color: #e69b4c;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    letter-spacing: 5px;
+    margin-bottom: 15px;
+}
+
+.hero-content > p:not(.subtitle) {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #e69b4c;
+    color: #101b30;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* =================================
+   3. NAVIGATION
+   STICKY POSITIONING
+================================= */
+
+nav {
+    background-color: #101b30;
+    padding: 15px 7%;
+
+    /* Sticky Navigation */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-container h2,
+footer h2 {
+    color: white;
+    letter-spacing: 2px;
+}
+
+.nav-container h2 span,
+footer h2 span {
+    color: #e69b4c;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+/* Pseudo-class */
+
+.nav-links a:hover {
+    color: #e69b4c;
+}
+
+.nav-links a:active {
+    color: white;
+}
+
+/* =================================
+   4. INTRODUCTION
+================================= */
+
+.intro {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.intro h2,
+.section-heading h2 {
+    color: #101b30;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro p:not(.section-label) {
+    margin-bottom: 15px;
+    color: #626b7b;
+}
+
+/* Pseudo-element */
+
+.intro > p:not(.section-label):first-of-type::first-letter {
+    font-size: 35px;
+    font-weight: bold;
+    color: #e69b4c;
+}
+
+/* =================================
+   5. DESTINATION SECTION
+================================= */
+
+.destinations {
+    background-color: #eaf0f7;
+    padding: 65px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+/* Pseudo-class */
+
+.destination-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.card-content {
+    padding: 22px;
+    display: flow-root;
+}
+
+/* =================================
+   6. FLOATING IMAGE
+   FLOAT LEFT & FLOAT RIGHT
+================================= */
+
+/* Gambar mengambang ke kiri */
+
+.float-left {
+    float: left;
+}
+
+/* Gambar mengambang ke kanan */
+
+.float-right {
+    float: right;
+}
+
+/* Gambar destinasi */
+
+.destination-image {
+    width: 42%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+/* Jarak gambar sebelah kiri */
+
+.destination-image.float-left {
+    margin-right: 18px;
+}
+
+/* Jarak gambar sebelah kanan */
+
+.destination-image.float-right {
+    margin-left: 18px;
+}
+
+/* Membersihkan efek float */
+
+.clear {
+    clear: both;
+}
+
+.category {
+    color: #d58a39;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card-content h3 {
+    color: #101b30;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.card-content > p {
+    color: #687386;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Combinator: Child Selector */
+
+.info > p {
+    font-size: 13px;
+    border-top: 1px solid #e5e9ef;
+    padding: 9px 0;
+    color: #475467;
+}
+
+.info strong {
+    color: #101b30;
+}
+
+/* =================================
+   7. QUOTE SECTION
+================================= */
+
+.quote {
+    background-color: #101b30;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.quote h2 {
+    font-size: 30px;
+    font-style: italic;
+    color: #e69b4c;
+    margin-bottom: 12px;
+}
+
+/* =================================
+   8. TABLE
+================================= */
+
+.summary {
+    padding: 65px 7%;
+}
+
+.summary h2 {
+    text-align: center;
+    color: #101b30;
+    margin-bottom: 30px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #e0e5ed;
+}
+
+th {
+    background-color: #101b30;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
+}
+
+/* Pseudo-class */
+
+tbody tr:hover {
+    background-color: #dce8f5;
+}
+
+/* =================================
+   9. PROFILE PAGE
+================================= */
+
+.profile-hero {
+    background-color: #101b30;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.profile-hero h1 {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+/* Profile Section */
+
+.profile-section {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+
+    background-color: white;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.profile-section h2 {
+    color: #101b30;
+    margin-bottom: 20px;
+
+    border-left: 4px solid #e69b4c;
+    padding-left: 12px;
+}
+
+/* =================================
+   10. PROFILE IMAGE FLOAT
+================================= */
+
+.biodata-container {
+    display: flow-root;
+}
+
+.profile-image {
+    float: left;
+
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+    border-radius: 50%;
+
+    margin: 0 25px 15px 0;
+
+    border: 5px solid #eaf0f7;
+}
+
+/* Education */
+
+.education {
+    padding-left: 25px;
+}
+
+.education li {
+    padding: 8px;
+}
+
+/* =================================
+   11. GUEST BOOK FORM
+================================= */
+
+form label {
+    display: block;
+    margin: 15px 0 6px;
+
+    font-weight: 600;
+    color: #101b30;
+}
+
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #cbd3df;
+    border-radius: 6px;
+
+    font-family: inherit;
+    font-size: 14px;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: none;
+
+    border-color: #e69b4c;
+
+    box-shadow: 0 0 5px rgba(230,155,76,0.3);
+}
+
+/* Radio Button */
+
+.form-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-option label {
+    margin: 0 15px 0 0;
+}
+
+/* Form Buttons */
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+form button {
+    padding: 12px 25px;
+
+    background-color: #101b30;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: #e69b4c;
+    color: #101b30;
+}
+
+form .reset-btn {
+    background-color: #8993a3;
+}
+
+/* =================================
+   12. FOOTER
+================================= */
+
+footer {
+    background-color: #101b30;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    margin: 8px 0;
+    color: #cbd3df;
+}
+
+footer a {
+    color: #e69b4c;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* =================================
+   13. RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    /* Destination Cards */
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    /* Navigation */
+
+    .nav-container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Profile */
+
+    .profile-section {
+        margin: 25px 15px;
+    }
+
+    /* Float Images */
+
+    .destination-image {
+        width: 42%;
+        height: 170px;
+    }
+
+    .profile-image {
+        width: 120px;
+        height: 120px;
+        margin-right: 15px;
+    }
+}
+
+/* =================================
+   14. MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 480px) {
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+        letter-spacing: 3px;
+    }
+
+    .intro h2,
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .destinations {
+        padding: 45px 5%;
+    }
+
+    .destination-image {
+        float: none;
+        display: block;
+
+        width: 100%;
+        height: 210px;
+
+        margin: 0 0 15px 0;
+    }
+
+    .card-content {
+        padding: 18px;
+    }
+
+    .profile-section {
+        padding: 20px;
+    }
+
+    .profile-image {
+        float: none;
+        display: block;
+
+        width: 140px;
+        height: 140px;
+
+        margin: 0 auto 20px;
+    }
+
+    .profile-section h2 {
+        font-size: 21px;
+    }
+
+    .form-buttons {
+        flex-wrap: wrap;
+    }
+}
